@@ -1,0 +1,4 @@
+/mtslink-transcribe
+*.exe
+bin/
+*.part
